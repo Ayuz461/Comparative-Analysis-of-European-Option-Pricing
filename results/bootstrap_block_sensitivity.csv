@@ -1,0 +1,6 @@
+better,worse,block,reduction_pct,ci_low,ci_high,days_won_pct,days
+boost,carry,1,19.12,14.77,23.23,67.63,346
+boost,carry,5,19.12,14.06,23.7,67.63,346
+boost,carry,10,19.12,13.02,24.43,67.63,346
+boost,carry,20,19.12,12.14,25.58,67.63,346
+boost,carry,40,19.12,12.04,25.53,67.63,346

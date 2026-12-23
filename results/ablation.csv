@@ -1,0 +1,5 @@
+better,worse,mae_better,block,reduction_pct,ci_low,ci_high,days_won_pct,days
+linear,carry,0.61,10,14.03,2.65,24.03,54.05,346
+boost_no_move,carry,0.696,10,1.86,0.51,2.81,55.2,346
+boost,carry,0.574,10,19.12,13.02,24.43,67.63,346
+boost,linear,0.574,10,5.92,-1.64,12.11,55.78,346

@@ -1,0 +1,5 @@
+better,worse,mae_better,block,reduction_pct,ci_low,ci_high,days_won_pct,days
+boost,flat,0.581,10,77.44,73.26,81.31,99.71,346
+boost,persist,0.581,10,27.71,23.21,32.64,83.82,346
+boost,ridge,0.581,10,28.63,24.76,32.95,82.95,346
+boost,carry,0.581,10,19.15,13.19,24.48,68.21,346

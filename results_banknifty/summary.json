@@ -1,0 +1,45 @@
+{
+  "data": {
+    "trading_days": 589,
+    "first": "2024-07-08",
+    "last": "2026-12-03",
+    "filter_log": {
+      "raw rows": 615413,
+      "5-90 days to expiry": 527257,
+      "liquid and above minimum price": 155078,
+      "forward available": 152489,
+      "out-of-the-money side only": 112703,
+      "moneyness range": 98857,
+      "implied volatility solved": 98857
+    },
+    "pairs": 88410,
+    "matched_share": 0.8943221016215341
+  },
+  "test": {
+    "start": "2025-07-01",
+    "days": 346,
+    "options": 48052,
+    "options_per_day": 138.878612716763
+  },
+  "naive_row_bootstrap_vs_carry": [
+    16.217086542625115,
+    17.636462263873426
+  ],
+  "remaining_error": {
+    "carry": {
+      "shared_shift_share": 0.8538587659531183,
+      "corr_with_index_move": -0.6836799043831181
+    },
+    "boost": {
+      "shared_shift_share": 0.7901163139676578,
+      "corr_with_index_move": -0.07971164246683349
+    }
+  },
+  "importance_vol_points": {
+    "m": 0.007838900773050828,
+    "sqrt_T": 0.013849514170625965,
+    "err_today": 0.0007897891409748281,
+    "index_move": 0.28151607496648645
+  },
+  "leak_check_max_train_end_before_prediction": true
+}

@@ -1,0 +1,9 @@
+kind,segment,rows,flat,persist,ridge,carry,boost
+moneyness,far puts,7616,8.305,1.005,0.992,0.899,0.782
+moneyness,near puts,9978,2.948,0.648,0.817,0.754,0.658
+moneyness,at the money,14503,0.926,0.542,0.774,0.658,0.552
+moneyness,near calls,9919,1.391,0.764,0.873,0.698,0.535
+moneyness,far calls,6036,4.793,1.187,0.902,0.702,0.525
+maturity,5-14 days,12205,4.386,1.263,1.105,1.023,0.837
+maturity,15-35 days,24301,2.811,0.729,0.806,0.672,0.544
+maturity,36-90 days,11546,1.97,0.464,0.613,0.511,0.419
